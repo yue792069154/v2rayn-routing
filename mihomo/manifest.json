@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T16:21:51Z",
+  "generated_at": "2026-12-03T20:41:37Z",
   "static_rules": 2033,
   "providers": {
     "broker": 151,
     "broker-ip": 151,
     "private": 132,
-    "reject": 208263,
-    "direct": 110256,
+    "reject": 208626,
+    "direct": 110260,
     "icloud": 53,
     "apple": 165,
     "google": 112,
     "gfw": 4484,
     "telegramcidr": 12,
-    "proxy": 27291,
+    "proxy": 27293,
     "cncidr": 9735
   },
-  "provider_rules_total": 360805
+  "provider_rules_total": 361174
 }
