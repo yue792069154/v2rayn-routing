@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-30T05:29:11+08:00",
+ "updated_at": "2026-12-07T05:29:23+08:00",
  "us_prime_first": "lustone-Hy2",
  "us_nodes": [
   "lustone-Hy2",
@@ -9,26 +9,9 @@
   "lustone-AnyTLS",
   "美国CF | lustone-ws-443",
   "电信优选1",
-  "电信优选3",
-  "电信优选4",
-  "电信优选5",
-  "美国住宅 | Hy2",
-  "美国住宅 | TUIC",
-  "美国住宅 | Reality",
-  "美国住宅 | CF WS 443",
-  "美国住宅 | 华为 Hy2",
-  "美国住宅 | 华为 TUIC",
-  "美国住宅 | 华为 WS"
+  "电信优选4"
  ],
- "residential_nodes": [
-  "美国住宅 | Hy2",
-  "美国住宅 | 华为 Hy2",
-  "美国住宅 | TUIC",
-  "美国住宅 | Reality",
-  "美国住宅 | CF WS 443",
-  "美国住宅 | 华为 TUIC",
-  "美国住宅 | 华为 WS"
- ],
+ "residential_nodes": [],
  "all_nodes": [
   "lustone-Hy2",
   "lustone-TUIC",
@@ -39,19 +22,7 @@
   "美国CF | lustone-ws-443",
   "新加坡 | 华为",
   "电信优选1",
-  "电信优选3",
   "电信优选4",
-  "电信优选5",
-  "cloady-日本",
-  "美国住宅 | Hy2",
-  "美国住宅 | TUIC",
-  "美国住宅 | Reality",
-  "美国住宅 | CF WS 443",
-  "美国住宅 | 华为 Hy2",
-  "美国住宅 | 华为 TUIC",
-  "美国住宅 | 华为 WS",
-  "TW-GCP-Reality",
-  "TW-GCP-Hy2",
-  "TW-GCP-TUIC"
+  "cloady-日本"
  ]
 }
